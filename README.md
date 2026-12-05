@@ -73,4 +73,4 @@ You can also remove the Luminal PATH line from your shell profile if you no long
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See licenses folder (languages: fa and eng)
